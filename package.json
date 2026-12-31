@@ -1,12 +1,19 @@
 {
   "name": "openclaw-doctor-pro",
-  "version": "2.0.0",
-  "description": "Deep diagnostic tool for OpenClaw installations — catches AND fixes the config mistakes that cost you 12 hours",
+  "version": "3.0.0-beta.1",
+  "description": "Local-first, read-only OpenClaw diagnostic inspection (experimental source beta; Linux fixture-tested)",
   "type": "module",
   "bin": {
     "openclaw-doctor": "./src/index.js"
   },
-  "keywords": ["openclaw", "diagnostics", "ollama", "gpu", "local-llm", "ai-tools", "autofix"],
+  "keywords": [
+    "openclaw",
+    "diagnostics",
+    "ollama",
+    "gpu",
+    "local-llm",
+    "ai-tools"
+  ],
   "author": "MetadataKing",
   "license": "MIT",
   "repository": {
@@ -14,6 +21,21 @@
     "url": "https://github.com/MetadataKing/openclaw-doctor-pro"
   },
   "engines": {
-    "node": ">=18"
-  }
+    "node": ">=24 <25"
+  },
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "BETA_VALIDATION.md"
+  ]
 }
